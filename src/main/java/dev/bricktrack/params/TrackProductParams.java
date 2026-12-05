@@ -33,7 +33,7 @@ public final class TrackProductParams implements BrickTrackParams {
 
     private Builder() {}
 
-    /** Required. set number (75192) or LEGO product link */
+    /** Required. set number (75192) or LEGO product link. */
     public Builder product(String value) {
       values.put("product", value);
       return this;

@@ -41,7 +41,7 @@ public final class BrickTrackClient {
   public static final String API_KEY_ENVIRONMENT_VARIABLE = "BRICKTRACK_API_KEY";
 
   /** SDK version sent in the User-Agent header. */
-  public static final String VERSION = "0.1.0";
+  public static final String VERSION = "0.3.0";
 
   /** Tasks run at the same time by {@link #batch}. */
   public static final int DEFAULT_CONCURRENCY = 10;
@@ -193,7 +193,7 @@ public final class BrickTrackClient {
   }
 
   /**
-   * Price history of any set number. Every price BrickTrack read for a set number on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A history of more than 5000 points is thinned evenly, keeping its first a…
+   * Price history of any set number. Every price BrickTrack read for a set number on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A price the store gave in another currency than the marketplace's isn't p…
    *
    * <p>{@code GET /history}
    */

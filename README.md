@@ -26,14 +26,14 @@ Then add it to your project. Maven:
 <dependency>
   <groupId>dev.bricktrack</groupId>
   <artifactId>bricktrack</artifactId>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
 </dependency>
 ```
 
 Gradle, with `mavenLocal()` in your repositories:
 
 ```kotlin
-implementation("dev.bricktrack:bricktrack:0.1.0")
+implementation("dev.bricktrack:bricktrack:0.3.0")
 ```
 
 ## Get your API key
